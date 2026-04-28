@@ -4,4 +4,4 @@
 
 ## 快速使用
 
-把你的账号信息、选题、品牌 brief 或待审文案贴给模型，并明确“使用 `compliance_review`”。输出后再调用 `compliance_review` 做发布前检查。
+明确写出“请使用 `compliance_review`”，并提供账号/选题/脚本/品牌 brief/汇报对象。输出后建议再调用 `compliance_review` 做最终发布检查。

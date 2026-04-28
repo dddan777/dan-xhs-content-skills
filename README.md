@@ -25,6 +25,8 @@
 | `ai_economics_explainer` | 生成 AI、Agent、Codex、多智能体和社会趋势科普 |
 | `brand_client_content_strategy` | 为 AI、科技、教育、消费和生活方式品牌设计内容策略 |
 | `compliance_review` | 发布前检查版权、广告法、小红书表达和 AI 味 |
+| `xhs_platform_operator_review` | 站在小红书平台经营者视角审查账号、脚本、标题、封面和商业化潜力 |
+| `commercialization_sales_upward_management` | 沉淀商业化、销售漏斗、品牌预算、向上汇报和 AI 工作流管理逻辑 |
 
 ## 如何安装
 
@@ -54,7 +56,7 @@ git clone https://github.com/dddan777/dan-xhs-content-skills.git
 
 ## 参考书来源说明
 
-本项目的方法论受到内容运营、小红书运营、文案写作和账号起号类参考书启发。详见 `docs/reference_sources.md`。
+本项目的方法论受到内容运营、小红书运营、文案写作、账号起号类参考书，以及 Jett 小红书商业化分享启发。详见 `docs/reference_sources.md`。
 
 ## 方法论提取原则
 
@@ -66,7 +68,7 @@ git clone https://github.com/dddan777/dan-xhs-content-skills.git
 
 ## 版权声明
 
-本仓库不包含原书内容，不包含原书 PDF，不包含未经授权的优秀账号原文大段摘录。本仓库只沉淀 DAN 在学习和实践后重新组织的原创方法论与使用框架。
+本仓库不包含原书内容，不包含原书 PDF，不包含 Jett DOCX 原文，不包含未经授权的优秀账号原文大段摘录。本仓库只沉淀 DAN 在学习和实践后重新组织的原创方法论与使用框架。
 
 ## 后续更新计划
 
